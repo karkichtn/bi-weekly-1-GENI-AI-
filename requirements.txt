@@ -1,0 +1,23 @@
+# Core PDF extraction
+pymupdf>=1.25.0,<2.0.0
+
+# Local embeddings
+sentence-transformers>=3.0.0,<7.0.0
+
+# Persistent local vector database
+chromadb>=1.0.0,<2.0.0
+
+# Official Google Gemini SDK
+google-genai>=1.0.0,<3.0.0
+
+# Structured output validation
+pydantic>=2.7.0,<3.0.0
+
+# Environment variables
+python-dotenv>=1.0.0,<2.0.0
+
+# Web interface
+streamlit>=1.40.0,<2.0.0
+
+# Testing
+pytest>=8.0.0,<10.0.0

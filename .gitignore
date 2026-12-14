@@ -1,0 +1,32 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated persistent vector database (rebuilt automatically from PDF)
+chroma_db/
+
+# Confidential assessment handbook PDF (keep locally in data/, never commit)
+data/*.pdf
+data/*.PDF
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit local secrets/config overrides
+.streamlit/secrets.toml
